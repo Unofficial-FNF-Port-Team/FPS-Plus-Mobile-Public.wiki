@@ -1,4 +1,4 @@
-**Welcome to the FPS Plus Mobile wiki!**
+**Mobile Controls**
 
 Here you will learn how to use the mobile controls
 
